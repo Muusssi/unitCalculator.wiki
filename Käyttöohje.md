@@ -37,7 +37,7 @@ Variable: matka_aika
 Laskenta on yleisesti ottaen eksaktia, mutta jakolaskun tulos pyöristetään sadan desimaalin tarkkuuteen.
 
 
-Vakioiden, yksiköiden ja muuttujien tietoja voi tarkastella kirjoittamalla niiden nimi tai lyhenne. Luettelot tunnetuista yksiköistä ja suureista löytyvät näiltä sivuilta: Linkki!!!
+Vakioiden, yksiköiden ja muuttujien tietoja voi tarkastella kirjoittamalla niiden nimi tai lyhenne. Luettelot tunnetuista yksiköistä ja suureista löytyvät täältä <Suureet ja yksiköt>
 <pre>
 oz
 Unit of mass: oz - ounces
