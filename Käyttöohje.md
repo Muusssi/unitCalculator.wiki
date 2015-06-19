@@ -37,7 +37,7 @@ Variable: matka_aika
 Laskenta on yleisesti ottaen eksaktia, mutta jakolaskun tulos pyöristetään sadan desimaalin tarkkuuteen.
 
 
-Vakioiden, yksiköiden ja muuttujien tietoja voi tarkastella kirjoittamalla niiden nimi tai lyhenne. Luettelot tunnetuista yksiköistä ja suureista löytyvät täältä <Suureet ja yksiköt>
+Vakioiden, yksiköiden ja muuttujien tietoja voi tarkastella kirjoittamalla niiden nimi tai lyhenne. Luettelot tunnetuista yksiköistä ja suureista löytyvät [täältä](Suureet ja yksiköt)
 <pre>
 oz
 Unit of mass: oz - ounces
@@ -83,7 +83,6 @@ v = ans km|h
 Variable: v
 =1 m|s
 </pre>
-
 
 
 
