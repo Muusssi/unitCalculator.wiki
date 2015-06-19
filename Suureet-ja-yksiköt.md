@@ -14,14 +14,14 @@ Kaikissa suureissa perusyksikkönä käytetään SI-järjestelmän perussuuretta
 * Å - ångström
 
 ### massa
-kg - kilogramma
-t - tonni
-gr - graani
-ka - karaatti
-st - stone
-lb - pauna
-oz - unssi
-u - atomimassa
+* kg - kilogramma
+* t - tonni
+* gr - graani
+* ka - karaatti
+* st - stone
+* lb - pauna
+* oz - unssi
+* u - atomimassa
 
 
 ### 
