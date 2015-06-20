@@ -52,6 +52,32 @@ Unit of mass: g - gram
 </pre>
 Jos jokin mielestäsi tärkeä yksikkö puuttuu se voidaan helposti lisätä.
 
+Yksikkö muunnoksia voi tehdä kahden laisia.
+Tiettyyn yksikköön muuttaminen tapahtuu kirjoittamalla laskun perään <code>:tulosyksikkö</code>
+<pre>
+1m|s:km|h
+= 3.6 km|h
+-------------
+15mi:km
+= 24.14016 km
+</pre>
+Jos taas halutaan esittää tulos kaikissa suureen yksiköissä jätetään tulosyksikkö määrittelemättä.
+<pre>
+1cup:
+Variable: var
+= 0.0002365 m3
+= 0.2365 l
+= 0.001487540199751804074916675734 bbl
+= 0.062476686817709670704272084518 gal
+= 0.052022704335943927223646155863 gal_uk
+= 0.008351932421742569781896259464 cu_ft
+= 14.432119001211931853547860323939 cu_in
+= 0.000309330304468652283832070136 cu_yd
+= 1 cup
+= 0.41622668074621612108412530799 pints
+= 0.499894314098499260198689494821 pints_us
+</pre>
+
 
 <h3>Syntaksi</h3>
 Numeroita tulkitaa melko vapaasti. Sekä ',' että '.' tulkitaan desimaalierottimiksi.
