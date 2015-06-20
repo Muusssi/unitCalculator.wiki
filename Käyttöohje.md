@@ -50,7 +50,7 @@ Unit of mass: g - gram
 1 g = 0.001 kg
 -------------
 </pre>
-Jos jokin mielestäsi tärkeä yksikkö puuttuu se voidaan helposti lisätä jos teet pyynnön TÄNNE.
+Jos jokin mielestäsi tärkeä yksikkö puuttuu se voidaan helposti lisätä.
 
 
 <h3>Syntaksi</h3>
