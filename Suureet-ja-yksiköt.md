@@ -2,12 +2,20 @@ Kaikissa suureissa perusyksikkönä käytetään SI-järjestelmän perussuuretta
 
 HUOM! Lista on vajaa ja sen kirjaaminen on vielä kesken - kymmeniä suureita puuttuu vielä.
 
+### Suureettomat
+* ei yksikköä
+* º, deg - asteet
+* π, pi - piitä
+* rad - radiaani (vastaa yksikötöntä)
+
 ## SI perussuureet:
 ### pituus
 * <i>m - metri</i>
 * in - tuuma
+* thou, mil - tuuman tuhannes osa
 * ft - jalka
 * yd - jaardi
+* fathom - syli
 * mi - maili
 * nmi - merimaili
 * ly - valovuosi
@@ -24,6 +32,7 @@ HUOM! Lista on vajaa ja sen kirjaaminen on vielä kesken - kymmeniä suureita pu
 * lb - pauna
 * oz - unssi
 * u - atomimassa
+* slug - slug
 
 ### aika
 * <i>s - sekuntia </i>
@@ -37,8 +46,11 @@ HUOM! Lista on vajaa ja sen kirjaaminen on vielä kesken - kymmeniä suureita pu
 ### sähkö virta
 * <i>A - amperi</i>
 		
-### lämpötila
+### lämpötila tai lämpötila ero
 * <i>K - kelvin</i>
+* Cº - Celsius
+* Fº - Farenheit
+Huom! Farenheit ja celsius asteita voi käyttää ainoastaa lämpötila eroilla laskemiseen! Eli Celsius asteiden muuntaminen Farenheit asteiksi ei anna vastaavaa lämpötilaa!
 		
 ### valovoima
 * <i>Cd - kandela</i>
@@ -64,6 +76,7 @@ HUOM! Lista on vajaa ja sen kirjaaminen on vielä kesken - kymmeniä suureita pu
 * atm - 
 * torr - torr
 * mmHg - elohopea millimetri
+* inHg - elohope tuuma
 * psi - paunaa per neliö tuuma (pounds per square inch)
 * pft - paunaa per neliö jalka (pounds per square foot)
 
@@ -74,9 +87,13 @@ HUOM! Lista on vajaa ja sen kirjaaminen on vielä kesken - kymmeniä suureita pu
 * <i>cal - calori</i>
 * <i>Wh - watti tunti</i>
 * <i>Nm - newton metri</i>
+* ftlb, ft_lb - jalka pauna
+* Btu - Brittiläinen lämpöyksikkö (British thermal unit)
+* Erg - erg
 
 ### teho
 * <i>W - vatti</i>
+* <i>J|s - joulea sekunissa</i>
 * hp - hevosvoima
 
 ### sähkövaraus
@@ -110,6 +127,60 @@ HUOM! Lista on vajaa ja sen kirjaaminen on vielä kesken - kymmeniä suureita pu
 
 ### katalyyttinen aktiivisuus
 * <i>kat - katal</i>
+
+
+
+## Muut johdannais suureet
+
+### Pinta-ala
+* <i>m2 - neliö metri</i>
+* ha - hehtaari
+* acre - eekkeri
+* b - barni
+* yd2 - neliö jaardi
+* ft2 - neliö jalka
+* mi2 - neliö maili
+* in2 - neliö tuuma
+
+### Tilavuus
+* <i>m3 - kuutio metri</i>
+* <i>l - litra</i>
+* bbl - barreli
+* gal - gallona (USA)
+* gal_uk - gallona (Imperial)
+* cu_ft, ft3 - kuutio jalka
+* cu_in, in3 - kuutio tuuma
+* cu_yd, yd3 - kuutio jaardi
+* cup - kuppi (USA)
+* pint - pint (Imperial)
+* pin_us - pint (USA)
+* fl_oz - neste unssi
+
+Luettelointi kesken tästä eteen päin.
+Kymmeniä suureita lisää.
+
+### Nopeus
+
+### Vauhti (engl. pace)
+
+### Tilavuus virtaus
+
+### Kiihtyvyys
+
+### Jerk (Kiihtyvyyden kiihtyvyys)
+
+### Snap (Kiihtyvyyden kiihtyvyyden kiihtyvyys)
+
+### Liikemäärä
+
+### Yank
+
+
+
+
+
+
+
 
 
 

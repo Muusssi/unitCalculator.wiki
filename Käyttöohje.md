@@ -1,6 +1,7 @@
 <h3>Pikaohje ja esimerkkejä</h3>
+Tämä ohje käsittelee laskimen uusinta versiota 1.4
 
-UnitCalculator on muuten tavallinen laskin, mutta erityisominaisuutenaan se käsittelee laskutoimituksia yksiköiden kera. Laskin käsittelee yhteen-, vähennys-, jako- ja kertolaskuja sekä kokonaisluku potensseja. Laskutoimituksissa voi siis käyttää erilaisia suureita ja yksiköitä. Tämän lisäksi laskin tuntee useita erilaisia luonnonvakioita.
+UnitCalculator on muuten tavallinen laskin, mutta erityisominaisuutenaan se käsittelee laskutoimituksia yksiköiden kera. Laskin käsittelee yhteen-, vähennys-, jako- ja kertolaskuja sekä kokonaisluku potensseja. Laskutoimituksissa voi siis käyttää erilaisia suureita ja yksiköitä. Tämän lisäksi laskin tuntee useita erilaisia luonnonvakioita. 
 <pre>
 (4+3-2*(4.5/-1.5))^2
 = 169
@@ -9,6 +10,9 @@ UnitCalculator on muuten tavallinen laskin, mutta erityisominaisuutenaan se käs
 -------------
 36km/15min
 = 40 m|s
+-------------
+sin(0.5*pi)+ln(e)
+= 2
 </pre> 
 
 Hydrostaattinen paine 15m syvyydessä:
@@ -16,7 +20,11 @@ Hydrostaattinen paine 15m syvyydessä:
 1000kg|m3 * g * 15m
 =147099.75 Pa
 </pre> 
-Huomaa että yksiköissä eksponentti merkitään perään numerona (pinta-ala <code>m2</code>) ja yksiköissä käytetään yksiselitteisyyden vuoksi '|'-merkkiä '/'-merkin sijasta, jottei se sekoittuisi muuten laskutoimituksessa esiintyviin jakomerkkeihin. Esim. kiihtyvyys<code>m|s2</code>
+<pre> 
+1000kg|m3 * g * 15m
+=147099.75 Pa
+</pre>
+Huomaa että yksiköissä eksponentti merkitään perään numerona (pinta-ala <code>m2</code>) ja yksiköissä käytetään yksiselitteisyyden vuoksi <code>|</code>-merkkiä <code>/</code>-merkin sijasta, jottei se sekoittuisi muuten laskutoimituksessa esiintyviin jakomerkkeihin. Esim. kiihtyvyys<code>m|s2</code>
 
 
 Tuloksia voi tallentaa muuttujiin ja edellisen laskun tulos on muuttujassa <code>ans</code>.
@@ -31,13 +39,27 @@ Variable: nopeus
 -------------
 matka_aika=matka/nopeus
 Variable: matka_aika
-=7714.95223283714730059986669628971339702288380359920017773828038213730282159520106643 s
+= 7714.952232837147300599866696289713 s
 -------------
+matka_aika:h
+= 2.143042286899207583499962971192 h
 </pre>
-Laskenta on yleisesti ottaen eksaktia, mutta jakolaskun tulos pyöristetään sadan desimaalin tarkkuuteen.
+Perus operaatioiden tarkkuus on käytännössä rajaton, mutta jakolaskun tulos pyöristetään sadan desimaalin tarkkuuteen jos tulos ei ole rationaalinen. Tulokset kuitenkin esitetään 30 desimaalin tarkkuudella vaikka sisäisessä laskennassa tarkkuus onkin suurempi.
 
+Laskin tarjoaa perus trigonometriset funktiot ja e- sekä 10-kantaiset logaritmi funktiot.
+<pre>
+ln(123)
+= 4.812184355372417
+-------------
+sin(2)^2 + cos(2)^2
+= 1.00000000000000001919461627559265
+-------------
+asin(0.5)
+= 0.5235987755982989
+</pre>
+Kuten toisesta esimerkistä voi huomata (tarkka tulos on tasan 1) näiden funktioiden tarkkuus ei nykyisessä versiossa vastaa muiden laskutoimitusten tarkkuutta, sillä niissä käytetään liukulukuja desimaalilukujen sijaan. Tämä tulee muuttumaan myöhemmissä vesioissa.
 
-Vakioiden, yksiköiden ja muuttujien tietoja voi tarkastella kirjoittamalla niiden nimi tai lyhenne. Luettelot tunnetuista yksiköistä ja suureista löytyvät [täältä](Suureet ja yksiköt)
+Vakioiden, yksiköiden, muuttujien ja funktioiden tietoja voi tarkastella kirjoittamalla niiden nimi tai lyhenne. Luettelot tunnetuista yksiköistä ja suureista löytyvät [täältä](Suureet ja yksiköt)
 <pre>
 oz
 Unit of mass: oz - ounces
@@ -49,10 +71,16 @@ Constant: g - normal gravitational acceleration
 Unit of mass: g - gram
 1 g = 0.001 kg
 -------------
+lg
+Function: logarithm with base 10 - lg(x)
+-------------
+e
+Constant: e - Napier's constant
+= 2.71828182845904523536028747135266249775724709369995
 </pre>
-Jos jokin mielestäsi tärkeä yksikkö puuttuu se voidaan helposti lisätä.
+Jos jokin mielestäsi tärkeä yksikkö tai vakio puuttuu se voidaan helposti lisätä.
 
-Yksikkö muunnoksia voi tehdä kahden laisia.
+Yksikkö muunnoksia voi tehdä kahden tyyppisiä.
 Tiettyyn yksikköön muuttaminen tapahtuu kirjoittamalla laskun perään <code>:tulosyksikkö</code>
 <pre>
 1m|s:km|h
@@ -89,7 +117,7 @@ Constant: G - gravitational constant
 </pre>
 
 Yksiköiden ja muuttujien nimet tulee kirjoittaa yhteen muuten ne tulkitaan eri yksiköiksi.
-Koska samat merkinnät voivat tarkoittaa sekä muuttujaa että yksikköä, niin eri tilanteissa sama nimi tulkitaan tilanteen mukaan. Esim g tarkoittaa joko grammaa tai normaalia gravitaatio kiihtyvyyttä.
+Koska samat merkinnät voivat tarkoittaa sekä muuttujaa että yksikköä, niin eri tilanteissa sama nimi tulkitaan tilanteen mukaan. Esim <code>g</code> tarkoittaa joko grammaa tai normaalia gravitaatio kiihtyvyyttä.
 <pre>
 1g
 Variable: var
@@ -102,8 +130,7 @@ Variable: var
 Jos muuttuja on yksikötön voidaan sille asettaa yksikkö.
 <pre>
 3.6
-Variable: var
-3.6
+= 3.6
 -------------
 v = ans km|h
 Variable: v
