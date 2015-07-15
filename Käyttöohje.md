@@ -25,6 +25,7 @@ Hydrostaattinen paine 15m syvyydessä:
 =147099.75 Pa
 </pre>
 Huomaa että yksiköissä eksponentti merkitään perään numerona (pinta-ala <code>m2</code>) ja yksiköissä käytetään yksiselitteisyyden vuoksi <code>|</code>-merkkiä <code>/</code>-merkin sijasta, jottei se sekoittuisi muuten laskutoimituksessa esiintyviin jakomerkkeihin. Esim. kiihtyvyys<code>m|s2</code>
+<code>|</code>-merkin saa PC näppäimistöstä Ctr+Alt+[näppäin Shift- ja Z-näppäinten välissä] ja mac Alt+7
 
 
 Tuloksia voi tallentaa muuttujiin ja edellisen laskun tulos on muuttujassa <code>ans</code>.
