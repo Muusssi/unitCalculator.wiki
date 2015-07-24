@@ -1,4 +1,4 @@
-Kaikissa suureissa perusyksikkönä käytetään SI-järjestelmän perussuuretta. Kaikissa SI-yksiköissä on käytössä kertoimet kuten: kilometri- km, milli mooli- mmol, mikrogramma- microg, atto sekunti- as ja mega pascal- MPa. Yksiköt jotka on kirjattu kursiivilla käyttävät näitä skaalaimia.
+Kaikissa suureissa perusyksikkönä käytetään SI-järjestelmän perussuuretta. Kaikissa SI-yksiköissä on käytössä kertoimet kuten: kilometri- km, milli mooli- mmol, mikrogramma- microg, atto sekunti- as ja mega pascal- MPa. Yksiköt jotka on kirjoitettu vahvennettuina käyttävät näitä skaalaimia.
 
 HUOM! Lista on vajaa ja sen kirjaaminen on vielä kesken - kymmeniä suureita puuttuu vielä.
 
@@ -10,7 +10,7 @@ HUOM! Lista on vajaa ja sen kirjaaminen on vielä kesken - kymmeniä suureita pu
 
 ## SI perussuureet:
 ### pituus
-* <i>m - metri</i>
+* <b>m - metri</b>
 * in - tuuma
 * thou, mil - tuuman tuhannes osa
 * ft - jalka
@@ -24,8 +24,8 @@ HUOM! Lista on vajaa ja sen kirjaaminen on vielä kesken - kymmeniä suureita pu
 * Å - ångström
 
 ### massa
-* <i>kg - kilogramma</i>
-* <i>t - tonni</i>
+* <b>kg - kilogramma</b>
+* <b>t - tonni</b>
 * gr - graani
 * ka - karaatti
 * st - stone
@@ -35,7 +35,7 @@ HUOM! Lista on vajaa ja sen kirjaaminen on vielä kesken - kymmeniä suureita pu
 * slug - slug
 
 ### aika
-* <i>s - sekuntia </i>
+* <b>s - sekuntia </b>
 * min - minuuttia
 * h - tunti
 * d - vuorokausi
@@ -44,35 +44,35 @@ HUOM! Lista on vajaa ja sen kirjaaminen on vielä kesken - kymmeniä suureita pu
 * a - vuosi (365d)
 		
 ### sähkö virta
-* <i>A - amperi</i>
+* <b>A - amperi</b>
 		
 ### lämpötila tai lämpötila ero
-* <i>K - kelvin</i>
+* <b>K - kelvin</b>
 * Cº - Celsius
 * Fº - Farenheit
 Huom! Farenheit ja celsius asteita voi käyttää ainoastaa lämpötila eroilla laskemiseen! Eli Celsius asteiden muuntaminen Farenheit asteiksi ei anna vastaavaa lämpötilaa!
 		
 ### valovoima
-* <i>Cd - kandela</i>
+* <b>Cd - kandela</b>
 
 ### ainemäärä
-* <i>mol - mooli</i>
+* <b>mol - mooli</b>
 
 
 
 ##Johdannais suureet, joiden perusyksiköllä on oma nimi
 
 ### taajuus
-* <i>Hz - hertsi</i>
+* <b>Hz - hertsi</b>
 * rpm - kierrosta minuutissa
 
 ### voima
-* <i>N - newton</i>
+* <b>N - newton</b>
 		
 ### paine tai energia tiheys
-* <i>Pa - pascal</i>
-* <i>bar - bar</i>
-* <i>J|m3 - joulea per kuutio metri</i>
+* <b>Pa - pascal</b>
+* <b>bar - bar</b>
+* <b>J|m3 - joulea per kuutio metri</b>
 * atm - 
 * torr - torr
 * mmHg - elohopea millimetri
@@ -82,58 +82,58 @@ Huom! Farenheit ja celsius asteita voi käyttää ainoastaa lämpötila eroilla 
 
 
 ### energia
-* <i>J - joule</i>
-* <i>eV - elektroni voltti</i>
-* <i>cal - calori</i>
-* <i>Wh - watti tunti</i>
-* <i>Nm - newton metri</i>
+* <b>J - joule</b>
+* <b>eV - elektroni voltti</b>
+* <b>cal - calori</b>
+* <b>Wh - watti tunti</b>
+* <b>Nm - newton metri</b>
 * ftlb, ft_lb - jalka pauna
 * Btu - Brittiläinen lämpöyksikkö (British thermal unit)
 * Erg - erg
 
 ### teho
-* <i>W - vatti</i>
-* <i>J|s - joulea sekunissa</i>
+* <b>W - vatti</b>
+* <b>J|s - joulea sekunissa</b>
 * hp - hevosvoima
 
 ### sähkövaraus
-* <i>C - coulombi</i>
+* <b>C - coulombi</b>
 
 ### jännite
-* <i>V - voltti</i>
+* <b>V - voltti</b>
 
 ### kapasitanssi
-* <i>F - faradi</i>
+* <b>F - faradi</b>
 		
 ### resistanssi
-* <i>Ω, ohm - ohmi</i>
+* <b>Ω, ohm - ohmi</b>
 
 ### johtavuus
-* <i>S - siemens</i>
+* <b>S - siemens</b>
 
 ### magneettivuo
-* <i>Wb - weber</i>
-* <i>Mx - maxwell</i>
+* <b>Wb - weber</b>
+* <b>Mx - maxwell</b>
 
 ### magneettivuon tiheys
-* <i>T - tesla</i>
-* <i>G - gauss</i>
+* <b>T - tesla</b>
+* <b>G - gauss</b>
 		
 ### induktanssi
-* <i>H - henry</i>
+* <b>H - henry</b>
 
 ### valovoimakkuus
-* <i>lx - lux</i>
+* <b>lx - lux</b>
 
 ### katalyyttinen aktiivisuus
-* <i>kat - katal</i>
+* <b>kat - katal</b>
 
 
 
 ## Muut johdannais suureet
 
 ### Pinta-ala
-* <i>m2 - neliö metri</i>
+* <b>m2 - neliö metri</b>
 * ha - hehtaari
 * acre - eekkeri
 * b - barni
@@ -143,8 +143,8 @@ Huom! Farenheit ja celsius asteita voi käyttää ainoastaa lämpötila eroilla 
 * in2 - neliö tuuma
 
 ### Tilavuus
-* <i>m3 - kuutio metri</i>
-* <i>l - litra</i>
+* <b>m3 - kuutio metri</b>
+* <b>l - litra</b>
 * bbl - barreli
 * gal - gallona (USA)
 * gal_uk - gallona (Imperial)
