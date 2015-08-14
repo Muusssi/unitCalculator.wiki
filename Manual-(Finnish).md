@@ -1,10 +1,11 @@
-<h3>Pikaohje ja esimerkkejä</h3>
-Tämä ohje käsittelee laskimen uusinta versiota 1.5
+## Käyttöohje ja esimerkkejä
+Tämä ohje käsittelee laskimen uusinta versiota 1.6
 
-UnitCalculator on muuten tavallinen laskin, mutta erityisominaisuutenaan se käsittelee laskutoimituksia yksiköiden kera. Laskin käsittelee yhteen-, vähennys-, jako- ja kertolaskuja sekä kokonaisluku potensseja. Laskutoimituksissa voi siis käyttää erilaisia suureita ja yksiköitä. Tämän lisäksi laskin tuntee useita erilaisia luonnonvakioita. 
+UnitCalculator on muuten tavallinen funktio laskin, mutta erityisominaisuutenaan se käsittelee laskutoimituksia yksiköiden ja mahdollisesti mittavirheen kanssa. Laskin käsittelee yhteen-, vähennys-, jako- ja kertolaskuja sekä kokonaisluku potensseja. Laskutoimituksissa voi siis käyttää erilaisia suureita sekä yksiköitä ja kykenee huomioimaan laskutoimituksissa kertyvän mittavirheen. Tämän lisäksi laskin tuntee useita erilaisia luonnonvakioita ja funktioita. 
 <pre>
 (4+3-2*(4.5/-1.5))^2
 = 169
+-----------------------
 15m + 8ft - 0.8km
 = -782.5616 m
 -----------------------
@@ -18,34 +19,30 @@ sin(0.5*pi)+ln(e)
 = 3628800
 </pre> 
 
-Hydrostaattinen paine 15m syvyydessä:
+Hydrostaattinen paine 15m syvyydessä (veden tiheys * gravitaatio kiihtyvyys * syvyys):
 <pre> 
 1000kg|m3 * g * 15m
 =147099.75 Pa
 </pre> 
-<pre> 
-1000kg|m3 * g * 15m
-=147099.75 Pa
-</pre>
-Huomaa että yksiköissä eksponentti merkitään perään numerona (pinta-ala <code>m2</code>) ja yksiköissä käytetään yksiselitteisyyden vuoksi <code>|</code>-merkkiä <code>/</code>-merkin sijasta, jottei se sekoittuisi muuten laskutoimituksessa esiintyviin jakomerkkeihin. Esim. kiihtyvyys<code>m|s2</code>
+Huomaa että yksiköissä eksponentti merkitään perään numerona (pinta-ala <code>m2</code>) ja yksiköissä käytetään yksiselitteisyyden vuoksi <code>|</code>-merkkiä <code>/</code>-merkin sijasta, jottei se sekoittuisi muuten laskutoimituksessa esiintyviin jakomerkkeihin. Esim. kiihtyvyys<code>m|s2</code>.
 <code>|</code>-merkin saa PC näppäimistöstä Ctr+Alt+[näppäin Shift- ja Z-näppäinten välissä] ja mac Alt+7
 
 
 Tuloksia voi tallentaa muuttujiin ja edellisen laskun tulos on muuttujassa <code>ans</code>.
 <pre>
 matka=15nmi
-Variable: matka
+-- Variable: matka
 =27780 m
 -----------------------
 nopeus=7kn
-Variable: nopeus
+-- Variable: nopeus
 =3.6008 m|s
 -----------------------
 matka_aika=matka/nopeus
-Variable: matka_aika
+-- Variable: matka_aika
 = 7714.952232837147300599866696289713 s
 -----------------------
-matka_aika:h
+ans:h
 = 2.143042286899207583499962971192 h
 </pre>
 Perus operaatioiden tarkkuus on käytännössä rajaton, mutta jakolaskun tulos pyöristetään sadan desimaalin tarkkuuteen jos tulos ei ole rationaalinen. Tulokset kuitenkin esitetään 30 desimaalin tarkkuudella vaikka sisäisessä laskennassa tarkkuus onkin suurempi.
@@ -67,7 +64,8 @@ cbrt(27)
 sqrt(10)
 = 3.1622776601683795
 </pre>
-Kuten toisesta esimerkistä voi huomata (tarkka tulos on tasan 1) näiden funktioiden tarkkuus ei nykyisessä versiossa vastaa muiden laskutoimitusten tarkkuutta, sillä niissä käytetään liukulukuja desimaalilukujen sijaan. Tämä tulee muuttumaan myöhemmissä vesioissa.
+Kuten toisesta esimerkistä voi huomata (tarkka tulos on tasan 1) näiden funktioiden tarkkuus ei nykyisessä versiossa vastaa muiden laskutoimitusten tarkkuutta, sillä niiden laskemiseen käytetään liukulukuja desimaalilukujen sijaan. Tämä tulee muuttumaan myöhemmissä vesioissa.
+
 
 Vakioiden, yksiköiden, muuttujien ja funktioiden tietoja voi tarkastella kirjoittamalla niiden nimi tai lyhenne. Luettelot tunnetuista yksiköistä ja suureista löytyvät [täältä](Suureet ja yksiköt)
 <pre>
@@ -90,7 +88,8 @@ Constant: e - Napier's constant
 </pre>
 Jos jokin mielestäsi tärkeä yksikkö tai vakio puuttuu se voidaan helposti lisätä.
 
-Yksikkö muunnoksia voi tehdä kahden tyyppisiä.
+### Yksikkö muunnokset
+Vastaus annetaan aina suureen perus yksikössä. Yksikkö muunnoksia voi tehdä kahden tyyppisiä.
 Tiettyyn yksikköön muuttaminen tapahtuu kirjoittamalla laskun perään <code>:tulosyksikkö</code>
 <pre>
 1m|s:km|h
@@ -128,19 +127,136 @@ Ajalla on oma erityinen esitysmuoto, joka muodostuu kokonaisista vuosista, päiv
 = 3.914789098173515981735159817352 a
 </pre>
 
+### Mittavirhe
+Mittavirhe (measurement error) ei ole oletuksena käytössä, mutta sen voi asettaa käyttöön tai pois 'options' valikosta. Kun mittavirhe on käytössä kaikki desimaaliluvut tulkitaan epätarkoiksi. Tämä tarkoittaa, että 10.0 saa arvon 10, mutta myös virhe arvon ±0.05. Vastaavasti 3.141 tulkitaan 3.141 ±0.0005. Kokonais luvut tulkitaan tarkoiksi.
+<pre>
+10
+= 10
+-----------------------
+10.0
+= 10
+±0.05
+-----------------------
+3.141
+= 3.141
+±0.0005
+-----------------------
+10.0 + 3.141
+= 13.141
+±0.0505
+-----------------------
+10.0 + 3.141
+= 13.141
+±0.0505
+</pre>
+Mittavirhe voidaan määritellä myös itse. Tähän käytetään kysymysmerkkiä. <code>arvo ? virhe</code>
+<pre>
+1500?15
+= 1500
+±15
+-----------------------
+10.0 ? 1.05
+= 10
+±1.05
+-----------------------
+3.141?0
+= 3.141
+</pre>
+Arvosta saadaan 'tarkka' jos mitta virheeksi asetetaan 0. Jos mittavirhe ei ollut käytössä ja kysymysmerkkiä käytetään laskutoimituksessa niin mittavirhe otetaan käyttöön automaattisesti. Myös eri luonnon vakioilla on mittavirhe ja funktiotkin huomioivat mitta virheet.
+<pre>
+sin(1?0.5)
+= 0.8414709848078965
+±0.3620454462036935
+</pre>
+Kun virheprosentti (error percentage) esitys on käytössä esittää laskin virheen myös suhteessa arvoon.
+<pre>
+75.0kg*g
+= 735.49875 N
+±0.49070775 N Error ≈ 0.06672 %
+-----------------------
+1000000?1
+= 1000000
+±1 Error < 0.00005 %
+</pre>
+Jos virhe on pienempi kuin 1e-50 sitä ei esitetä, vaikkei sen arvo olekaan 'tarkka'.
+<pre>
+10?0.00000000000000000000000000000000000000000000000001
+= 10
+</pre>
+
+Virheen esittäminen plus-miinus -muodossa saattaa joskus olla harhaanjohtavaa, sillä se on yksinkertaistettu maksimaalisen virheen määrä. Todellisuudessa virhettä käsitellään lukualueena, jolla on ylä- ja alaraja, jotka saadaan näkyviin asettamalla virhealue (error range) näkyviin.
+<pre>
+sin(1.5?0.2)
+= 0.9974949866040544
+Error range = [0.963558185417193, 1]
+±0.0339368011868614
+</pre>
+Plus-miinus esityksestä voi saada sellaisen käsityksen, että arvo voisi olla suurempaa kuin yksi.
+<pre>
+0.9974949866040544 + 0.0339368011868614
+= 1.0314317877909158
+</pre>
+
+Kun mittavirhe on käytössä laskuttoimitukset/funktiot, joita ei ole määritelty jossain pisteessä, joka on mahdollisen virheen sisällä, aiheuttavat virheen vaikka tulos olisikin määritelty laskun mukaisessa arvossa.
+<pre>
+1/(2?2)
+Error: Zero is in the range of possible measurement error of the divisor.
+Possible divivison by zero.
+= 2
+Error range = [0, 4]
+±2
+</pre>
+
+Virheen voi asettaa numerolle tai muuttujalle, mutta ei laskutoimitukselle.
+<pre>
+a=10
+-- Variable: a
+= 10
+-----------------------
+a?1
+= 10
+±1
+-----------------------
+(3+3)?1
+Error: measurement error can only be declared to numbers or variables.
+</pre>
+
+Mikäli muuttujalle tai luvulle asetetaan sekä virhe, että muuttuja tulee virhe asettaa ensiksi.
+<pre>
+10 ? 2 km
+= 10000 m
+±2000 m
+-----------------------
+10km ? 2
+Error: Unit should be decleared after measurement error.
+</pre>
+Myös muuttujaa voi käyttää virheenä.
+<pre>
+virhe = 15m
+-- Variable: virhe
+= 15 m
+-----------------------
+matka = 3.4 km
+-- Variable: matka
+= 3400 m
+±50 m
+-----------------------
+matka ? virhe
+= 3400 m
+±15 m
+</pre>
 
 
-<h3>Syntaksi</h3>
+## Syntaksi seikkoja
 Numeroita tulkitaa melko vapaasti. Sekä ',' että '.' tulkitaan desimaalierottimiksi.
 <code>2.7 + 2,7 = 5.4</code>
-Lukuja voi syöttää myös eksponentti muodossa: <code>c = 2.99792458E8 m|s = 2.99792458e8 m|s</code>
+Lukuja voi syöttää myös eksponentti muodossa: <code>c = 2.99792458E8 m|s</code>
 <pre>
 Constant: G - gravitational constant
 =66.7259E-12 Nm2|kg2
 </pre>
 
-Yksiköiden ja muuttujien nimet tulee kirjoittaa yhteen muuten ne tulkitaan eri yksiköiksi.
-Koska samat merkinnät voivat tarkoittaa sekä muuttujaa että yksikköä, niin eri tilanteissa sama nimi tulkitaan tilanteen mukaan. Esim <code>g</code> tarkoittaa joko grammaa tai normaalia gravitaatio kiihtyvyyttä.
+Yksiköiden ja muuttujien nimet tulee kirjoittaa yhteen muuten ne tulkitaan eri yksiköiksi. Koska samat merkinnät voivat tarkoittaa sekä muuttujaa että yksikköä, niin eri tilanteissa sama nimi tulkitaan tilanteen mukaan. Esim <code>g</code> tarkoittaa joko grammaa tai normaalia gravitaatio kiihtyvyyttä.
 <pre>
 1g
 Variable: var
