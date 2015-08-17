@@ -168,6 +168,7 @@ sin(1?0.5)
 = 0.8414709848078965
 ±0.3620454462036935
 </pre>
+
 Kun virheprosentti (error percentage) esitys on käytössä esittää laskin virheen myös suhteessa arvoon.
 <pre>
 75.0kg*g
@@ -176,8 +177,9 @@ Kun virheprosentti (error percentage) esitys on käytössä esittää laskin vir
 -----------------------
 1000000?1
 = 1000000
-±1 Error < 0.00005 %
+±1 Error &lt 0.00005 %
 </pre>
+
 Jos virhe on pienempi kuin 1e-50 sitä ei esitetä, vaikkei sen arvo olekaan 'tarkka'.
 <pre>
 10?0.00000000000000000000000000000000000000000000000001
@@ -230,6 +232,7 @@ Mikäli muuttujalle tai luvulle asetetaan sekä virhe, että muuttuja tulee virh
 10km ? 2
 Error: Unit should be decleared after measurement error.
 </pre>
+
 Myös muuttujaa voi käyttää virheenä.
 <pre>
 virhe = 15m
