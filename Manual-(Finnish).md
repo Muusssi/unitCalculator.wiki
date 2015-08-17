@@ -177,7 +177,7 @@ Kun virheprosentti (error percentage) esitys on käytössä esittää laskin vir
 -----------------------
 1000000?1
 = 1000000
-±1 Error &lt 0.00005 %
+±1 Error &lt; 0.00005 %
 </pre>
 
 Jos virhe on pienempi kuin 1e-50 sitä ei esitetä, vaikkei sen arvo olekaan 'tarkka'.
