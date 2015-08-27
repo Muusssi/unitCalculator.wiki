@@ -1,5 +1,5 @@
 ## Käyttöohje ja esimerkkejä
-Tämä ohje käsittelee laskimen uusinta versiota 1.6
+Tämä ohje käsittelee laskimen uusinta versiota 1.7
 
 UnitCalculator on muuten tavallinen funktio laskin, mutta erityisominaisuutenaan se käsittelee laskutoimituksia yksiköiden ja mahdollisesti mittavirheen kanssa. Laskin käsittelee yhteen-, vähennys-, jako- ja kertolaskuja sekä kokonaisluku potensseja. Laskutoimituksissa voi siis käyttää erilaisia suureita sekä yksiköitä ja kykenee huomioimaan laskutoimituksissa kertyvän mittavirheen. Tämän lisäksi laskin tuntee useita erilaisia luonnonvakioita ja funktioita. 
 <pre>
@@ -66,7 +66,6 @@ sqrt(10)
 </pre>
 Kuten toisesta esimerkistä voi huomata (tarkka tulos on tasan 1) näiden funktioiden tarkkuus ei nykyisessä versiossa vastaa muiden laskutoimitusten tarkkuutta, sillä niiden laskemiseen käytetään liukulukuja desimaalilukujen sijaan. Tämä tulee muuttumaan myöhemmissä vesioissa.
 
-
 Vakioiden, yksiköiden, muuttujien ja funktioiden tietoja voi tarkastella kirjoittamalla niiden nimi tai lyhenne. Luettelot tunnetuista yksiköistä ja suureista löytyvät [täältä](Suureet ja yksiköt)
 <pre>
 oz
@@ -125,6 +124,19 @@ Ajalla on oma erityinen esitysmuoto, joka muodostuu kokonaisista vuosista, päiv
 = 204.128288690476190476190476190476 wk
 = 47.629934027777777777777777777778 mo
 = 3.914789098173515981735159817352 a
+</pre>
+
+Käytössäsi on myös käteviä aika funktioita. Jos olet syntynyt huhtikuun kolmantena päivänä 1990 voit selvittää ikäsi seuraavasti (jos siis synnyit tismalleen keskiyöllä):
+<pre>
+now() - date(1990; 4; 3):
+= 25 years 152 days 19 hours 0 mins 1.498 s 
+= 801601201.498 s
+= 13360020.024966666666666666666666666667 min
+= 222667.000416111111111111111111111111 h
+= 9277.79168400462962962962962962963 d
+= 1325.398812000661375661375661375661 wk
+= 309.259722800154320987654320987654 mo
+= 25.418607353437341451040081177067 a
 </pre>
 
 ### Mittavirhe
